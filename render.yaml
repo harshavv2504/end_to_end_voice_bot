@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: flask-voice-agent-demo
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python client.py
+    envVars:
+      - key: FLASK_ENV
+        value: production
+      # Add your other environment variables here, e.g. DEEPGRAM_API_KEY

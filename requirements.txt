@@ -1,0 +1,7 @@
+PyAudio
+websockets
+janus
+Flask
+Flask-SocketIO
+python-dotenv
+requests
